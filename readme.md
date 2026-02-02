@@ -30,6 +30,7 @@ Terminal tools and VS Code extensions for AI-assisted development.
 **Command Line Tools**
 - [Claude Code](https://www.anthropic.com/claude-code) - Agentic command line tool for delegating coding tasks
 - [Aider](https://aider.chat/) - AI pair programming in your terminal with free tool requiring API keys
+- [AdaL](https://sylph.ai/) - AI coding CLI from SylphAI with multi-model support and powerful file editing tools, built on AdalFlow
 - [GitHub Copilot CLI](https://githubnext.com/projects/copilot-cli/) - AI-powered command line assistance
 
 **VS Code Extensions**
