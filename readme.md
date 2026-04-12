@@ -53,6 +53,8 @@ AI tools designed for specific aspects of development workflow.
 - [AskCodi](https://www.askcodi.com/) - Comprehensive coding assistance with educational focus and clear explanations
 - [CodeWP](https://codewp.ai/) - WordPress-specific AI code generator trained on WordPress standards and best practices
 - [v0 by Vercel](https://v0.dev/) - AI-powered UI generator that creates React components with Tailwind CSS from natural language prompts, enabling rapid prototyping and frontend development
+- [toprank](https://github.com/nowork-studio/toprank) - Open-source Claude Code plugin providing SEO and Google Ads skills — connects Google Search Console, PageSpeed Insights, and the Google Ads API directly in your terminal
+
 
 ## Code Review & Quality
 
