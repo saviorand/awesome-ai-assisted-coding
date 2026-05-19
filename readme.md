@@ -49,6 +49,7 @@ AI tools designed for specific aspects of development workflow.
 
 - [Qodo](https://www.qodo.ai/) - Agentic AI platform with test generation, code review, and auto-documentation capabilities
 - [Sourcegraph Cody](https://sourcegraph.com/cody) - AI assistant for code search and navigation across large, complex codebases
+- [agenttrace](https://github.com/luoyuctl/agenttrace) - Local TUI for inspecting AI coding agent session history, costs, tokens, latency, failures, health, and reports
 - [CodeGeeX](https://codegeex.ai/) - Multilingual code generation with support for multiple IDEs and programming languages
 - [AskCodi](https://www.askcodi.com/) - Comprehensive coding assistance with educational focus and clear explanations
 - [CodeWP](https://codewp.ai/) - WordPress-specific AI code generator trained on WordPress standards and best practices
