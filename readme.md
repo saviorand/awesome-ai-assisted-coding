@@ -61,6 +61,7 @@ AI-powered tools for code review, quality assurance, and security.
 **Code Review**
 - [CodeRabbit](https://coderabbit.ai/) - AI-powered code review with comprehensive overviews and best practices suggestions
 - [Sourcery](https://sourcery.ai/) - Python-focused code quality improvement through AI-powered refactoring
+- [Vibe Coding Profiler](https://bolokonon.vercel.app) - Profiles git history to show how a developer's coding rhythm, commit habits, and craftsmanship patterns carry over or change when working with AI coding agents
 
 **Security & Testing**
 - [Snyk](https://snyk.io/) - AI-powered security platform with DeepCode AI for vulnerability analysis and real-time scanning
