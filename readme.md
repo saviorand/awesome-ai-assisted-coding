@@ -53,6 +53,7 @@ AI tools designed for specific aspects of development workflow.
 - [AskCodi](https://www.askcodi.com/) - Comprehensive coding assistance with educational focus and clear explanations
 - [CodeWP](https://codewp.ai/) - WordPress-specific AI code generator trained on WordPress standards and best practices
 - [v0 by Vercel](https://v0.dev/) - AI-powered UI generator that creates React components with Tailwind CSS from natural language prompts, enabling rapid prototyping and frontend development
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Code Review & Quality
 
